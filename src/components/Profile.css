@@ -1,0 +1,139 @@
+.profile-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #0d1117;
+}
+
+.profile {
+  width: 100%;
+  max-width: 600px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 40px;
+}
+
+/* Header */
+.header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin: 0 0 8px 0;
+  color: #c9d1d9;
+}
+
+.role {
+  font-size: 16px;
+  color: #238636;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Bio */
+.bio {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #8b949e;
+  margin: 0 0 30px 0;
+}
+
+/* Section */
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #8b949e;
+  margin: 0 0 12px 0;
+  letter-spacing: 1px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.skills span:hover {
+  border-color: #58a6ff;
+  color: #58a6ff;
+}
+
+/* Links */
+.links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  padding: 8px 16px;
+  background: #238636;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid #238636;
+}
+
+.links a:hover {
+  background: #2ea043;
+  box-shadow: 0 4px 12px rgba(35, 134, 54, 0.3);
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #30363d;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 12px;
+  color: #6e7681;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .profile {
+    padding: 30px 20px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .links {
+    gap: 8px;
+  }
+
+  .links a {
+    flex: 1;
+    text-align: center;
+  }
+}
